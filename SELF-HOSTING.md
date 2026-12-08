@@ -14,7 +14,6 @@ section in the [README](README.md) instead.
 ├── prisma/               # Prisma schema (app shell only; the game needs no DB)
 ├── public/               # PWA manifest, icon, service worker
 ├── package.json          # deps + scripts
-├── bun.lock              # lockfile (npm/pnpm also work)
 └── next.config.ts, tsconfig.json, tailwind/postcss/eslint configs
 ```
 
@@ -28,7 +27,7 @@ Game modes:
 
 ## 2. Requirements
 
-- **Node.js 20+** and npm — or **Bun 1.1+** if you prefer (the lockfile is Bun's).
+- **Node.js 20+** and npm — or **Bun 1.1+** if you prefer.
 - Port **3000** for the web app, port **3003** for the room server (both configurable).
 
 ## 3. Install and run (web app)
