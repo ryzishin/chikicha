@@ -1,0 +1,25 @@
+{
+  "name": "Chikicha — Card Game",
+  "short_name": "Chikicha",
+  "id": "/",
+  "description": "A shedding card game with the Baklay bridge, instant wins with the lone 2 and Four-of-a-kind Specials. Play vs AI, over a WLAN hotspot with no internet, or in online rooms.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b3d2e",
+  "theme_color": "#0b3d2e",
+  "icons": [
+    {
+      "src": "/chikicha-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/chikicha-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

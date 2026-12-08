@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0b3d2e"/>
+  <rect x="150" y="90" width="212" height="300" rx="24" fill="#f5f0e1" stroke="#c9a227" stroke-width="10" transform="rotate(-8 256 240)"/>
+  <rect x="150" y="110" width="212" height="300" rx="24" fill="#fffdf5" stroke="#c9a227" stroke-width="10" transform="rotate(6 256 260)"/>
+  <text x="256" y="230" font-family="Georgia, serif" font-size="120" font-weight="bold" fill="#0b3d2e" text-anchor="middle">2</text>
+  <text x="256" y="340" font-family="serif" font-size="110" fill="#b91c1c" text-anchor="middle">♥</text>
+  <text x="70" y="470" font-family="Arial, sans-serif" font-size="52" font-weight="bold" fill="#e7b93c" text-anchor="start" letter-spacing="4">CHIKICHA</text>
+</svg>
